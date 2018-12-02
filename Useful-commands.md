@@ -10,3 +10,8 @@
 ## Getting dir size in readable format
 
 `du -hs .` [https://superuser.com/a/402000](https://superuser.com/a/402000)
+
+## Debugging a C/C++ Program with gdb/lldb
+ 
+`gdb ./a.out`
+[https://stackoverflow.com/a/2876374](https://stackoverflow.com/a/2876374)
