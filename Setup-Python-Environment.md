@@ -30,7 +30,7 @@ The downloaded modules are stored in:
 
 #### Activation / Deactivation
 
-`source activate myenv`
+`source activate myenv` <br></br>
 `source deactivate`
 
 ## Using conda and pip together
