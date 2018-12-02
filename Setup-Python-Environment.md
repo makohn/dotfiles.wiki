@@ -14,7 +14,10 @@ Follow these instructions:
 
 The downloaded modules are stored in:
 
-`/usr/local/ext/miniconda3/pkgs`
+`/usr/local/ext/miniconda3/pkgs` <br></br>
 
+## Setting virtual environment with Conda
+
+`conda create --name myenv`
 
 
