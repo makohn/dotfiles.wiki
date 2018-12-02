@@ -11,3 +11,10 @@
 Follow these instructions:
 
 [https://www.davidculley.com/installing-python-on-a-mac/](https://www.davidculley.com/installing-python-on-a-mac/)
+
+The downloaded modules are stored in:
+
+`/usr/local/ext/miniconda3/pkgs`
+
+
+
