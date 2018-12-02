@@ -27,3 +27,7 @@ The downloaded modules are stored in:
 ## Setting virtual environment with Conda
 
 `conda create --name myenv`
+
+## Using conda and pip together
+
+[https://github.com/ContinuumIO/anaconda-issues/issues/1429#issuecomment-320117143](https://github.com/ContinuumIO/anaconda-issues/issues/1429#issuecomment-320117143)
