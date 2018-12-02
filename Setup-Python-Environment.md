@@ -4,9 +4,9 @@
 
 ## Anaconda
 
-`sudo mkdir /usr/local/ext/miniconda3`
-`sudo chmod -R 777 /usr/local/ext/miniconda3`
-`sudo chown -R <USER> /usr/local/ext/miniconda3`
+`sudo mkdir /usr/local/ext/miniconda3` <br></br>
+`sudo chmod -R 777 /usr/local/ext/miniconda3` <br></br>
+`sudo chown -R <USER> /usr/local/ext/miniconda3` <br></br>
 
 Follow these instructions:
 
