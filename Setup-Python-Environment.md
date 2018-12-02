@@ -28,6 +28,11 @@ The downloaded modules are stored in:
 
 `conda create --name myenv`
 
+#### Activation / Deactivation
+
+`source activate myenv`
+`source deactivate`
+
 ## Using conda and pip together
 
 [https://github.com/ContinuumIO/anaconda-issues/issues/1429#issuecomment-320117143](https://github.com/ContinuumIO/anaconda-issues/issues/1429#issuecomment-320117143)
