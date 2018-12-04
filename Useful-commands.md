@@ -18,7 +18,7 @@
 `gdb ./a.out`
 [https://stackoverflow.com/a/2876374](https://stackoverflow.com/a/2876374)
 
-### Show which `dylib` files have been used to execute a program
+### Show which dylib files have been used to execute a program
 
 `otool -L /path/to/program`(https://apple.stackexchange.com/a/247229)
 ## Raspberry Pi
