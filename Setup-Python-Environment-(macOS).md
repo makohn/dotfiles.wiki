@@ -28,6 +28,10 @@ The downloaded modules are stored in:
 
 `conda create --name myenv`
 
+#### List environments
+
+`conda info --envs`
+
 #### Activation / Deactivation
 
 `source activate myenv` <br></br>
