@@ -29,7 +29,7 @@
 
 ## Unix/ Linux 
 
-taken from: [https://www.youtube.com/watch?v=Zuwa8zlfXSY]
+taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
 ### 1. redo last command but as root
 
@@ -41,7 +41,7 @@ taken from: [https://www.youtube.com/watch?v=Zuwa8zlfXSY]
 
 ### 3. create a super fast RAM disk (volatile)
 
-`mkdir -p /mnt/ram`
+`mkdir -p /mnt/ram` <br>
 `mount -t tmpfs tmpfs /mnt/ram -o size=8192M` 
 
 ### 4. don't add command to history (not the **leading space**)
@@ -58,7 +58,7 @@ taken from: [https://www.youtube.com/watch?v=Zuwa8zlfXSY]
 
 ### 7. quickly create folders
 
-`mkdir -p folder/{sub1, sub2}/{sub1, sub2, sub3}`
+`mkdir -p folder/{sub1, sub2}/{sub1, sub2, sub3}` <br>
 `mkdir -p folder/{1..100}/{1..100}`
 
 ### 8. intercept stdout and log to file
