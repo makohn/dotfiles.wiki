@@ -46,7 +46,7 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
 ### 4. don't add command to history (note the **leading space**)
 
-` ls -l`
+&nbsp;` ls -l`
 
 ### 5. fix a really long command in editor
 
