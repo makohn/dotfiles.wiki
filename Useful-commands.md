@@ -26,3 +26,45 @@
 ### Change keyboard layout
 
 `setxkbmap de`
+
+## Unix/ Linux 
+
+taken from: [https://www.youtube.com/watch?v=Zuwa8zlfXSY]
+
+### 1. redo last command but as root
+
+`sudo !!`
+
+### 2. open an editor to run a command
+
+`ctrl+e+x`
+
+### 3. create a super fast RAM disk (volatile)
+
+`mkdir -p /mnt/ram`
+`mount -t tmpfs tmpfs /mnt/ram -o size=8192M` 
+
+### 4. don't add command to history (not the **leading space**)
+
+` ls -l`
+
+### 5. fix a really long command in editor
+
+`fc`
+
+### 6. tunnel with ssh (local port 3337 -> remote host's 127.0.0.1 on port 6379)
+
+`ssh -L 3337:127.0.0.1:6379 user@remotehost.com -N`
+
+### 7. quickly create folders
+
+`mkdir -p folder/{sub1, sub2}/{sub1, sub2, sub3}`
+`mkdir -p folder/{1..100}/{1..100}`
+
+### 8. intercept stdout and log to file
+
+`cat file | tee -a log | cat > /dev/null`
+
+### 9. exit terminal but leave all processes running
+
+`disown -a && exit`
