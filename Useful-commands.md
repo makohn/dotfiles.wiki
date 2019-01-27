@@ -44,7 +44,7 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 `mkdir -p /mnt/ram` <br>
 `mount -t tmpfs tmpfs /mnt/ram -o size=8192M` 
 
-### 4. don't add command to history (not the **leading space**)
+### 4. don't add command to history (note the **leading space**)
 
 ` ls -l`
 
