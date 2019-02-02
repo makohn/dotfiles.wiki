@@ -68,3 +68,9 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 ### 9. exit terminal but leave all processes running
 
 `disown -a && exit`
+
+## CS-Approved
+
+### 1. recursively remove files found by `find`
+
+`find . -name "*.txt" -exec rm -rf {} \;`
