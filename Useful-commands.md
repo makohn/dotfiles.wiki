@@ -1,3 +1,10 @@
+#### Table of Contents
+1. [macOS](#macOS)
+2. [Raspberry Pi](#RasPi)
+3. [Unix/Linux](#Unix)
+4. [CS-Approved](#CS-Approved)
+5. [Netcat](#Netcat)
+
 ## macOS
 
 ### Recording a wav
@@ -21,13 +28,13 @@
 ### Show which dylib files have been used to execute a program
 
 `otool -L /path/to/program`(https://apple.stackexchange.com/a/247229)
-## Raspberry Pi
+## RasPi
 
 ### Change keyboard layout
 
 `setxkbmap de`
 
-## Unix/ Linux 
+## Unix 
 
 taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
@@ -74,3 +81,29 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 ### 1. recursively remove files found by `find`
 
 `find . -name "*.txt" -exec rm -rf {} \;`
+
+## Netcat
+
+(taken from [Twitter](https://pbs.twimg.com/media/DrSjGFOU0AAK6eZ.jpg:large))
+
+### start a server and listen on PORT
+
+`nc -l PORT`
+
+### be a client and open TCP/UDP connection to IP:PORT
+
+`nc IP PORT`
+
+### Send files (💖)
+
+##### receiver:
+
+`nc -l 8080 > file`
+
+##### sender:
+
+`cat file | nc YOUR_IP 8080`
+
+### Make HTTP requests
+
+`printf 'GET / HTTP/1.1\nHost:example.com\r\n\r\n' | nc example.com 80`
