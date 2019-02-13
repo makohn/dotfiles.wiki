@@ -102,7 +102,7 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
 ##### sender:
 
-`cat file | nc YOUR_IP 8080`
+`cat file | nc RECEIVERS_IP 8080`
 
 ### Make HTTP requests
 
