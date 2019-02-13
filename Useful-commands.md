@@ -76,6 +76,10 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
 `disown -a && exit`
 
+### 10. find all (known) ip addresses in LAN
+
+`arp -a`
+
 ## CS-Approved
 
 ### 1. recursively remove files found by `find`
