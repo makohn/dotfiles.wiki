@@ -111,3 +111,10 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 ### Make HTTP requests
 
 `printf 'GET / HTTP/1.1\nHost:example.com\r\n\r\n' | nc example.com 80`
+
+## General
+
+### Mirror website
+
+`wget --mirror --convert-links --adjust-extension --page-requisites 
+--no-parent http://example.org`
