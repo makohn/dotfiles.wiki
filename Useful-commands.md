@@ -118,3 +118,11 @@ taken from: [YouTube](https://www.youtube.com/watch?v=Zuwa8zlfXSY)
 
 `wget --mirror --convert-links --adjust-extension --page-requisites 
 --no-parent http://example.org`
+
+### Turn single line file into multiple lines
+
+```
+fold -100 -s file.txt > file_folded.txt
+# -s : do not split words (wrap only on space)
+# -100 : ca. 100 chars per line
+```
