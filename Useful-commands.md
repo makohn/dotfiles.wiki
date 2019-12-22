@@ -16,6 +16,10 @@
 
 `afplay test.wav` [https://superuser.com/a/298203](https://superuser.com/a/298203)<br></br>
 
+### Conver to sample rate
+
+`sox file.wav -r 16000 newfile.wav`
+
 ### Getting dir size in readable format
 
 `du -hs .` [https://superuser.com/a/402000](https://superuser.com/a/402000)
