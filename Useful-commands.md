@@ -126,3 +126,11 @@ fold -100 -s file.txt > file_folded.txt
 # -s : do not split words (wrap only on space)
 # -100 : ca. 100 chars per line
 ```
+
+### Split file into multiple files 
+
+```
+split -l 200000 file.txt --additional-suffix MYSUFFIX
+# -l : the number of lines that the splitted files will have
+# --additional-suffix : an additional suffix for the files
+```
